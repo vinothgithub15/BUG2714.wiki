@@ -30,7 +30,7 @@ Q_ML2_TENANT_NETWORK_TYPE=vxlan
 
 ENABLE_TENANT_TUNNELS=True
 
-VNCSERVER_PROXYCLIENT_ADDRESS=10.x.x.156
+VNCSERVER_PROXYCLIENT_ADDRESS=10.xxx.xxx.156
 VNCSERVER_LISTEN=0.0.0.0
 
 FLOATING_RANGE=12.13.14.0/24
@@ -50,10 +50,10 @@ SERVICE_PASSWORD=admin
 ADMIN_PASSWORD=admin
 
 enable_plugin networking-odl https://github.com/openstack/networking-odl
-ODL_MGR_IP=10.x.x.149
+ODL_MGR_IP=10.xxx.xxx.149
 ODL_PORT=8080
 #ODL_BOOT_WAIT=123
-#ODL_OVS_MANAGERS=10.x.x.111,10.x.x.144,10.x.x.145
+#ODL_OVS_MANAGERS=10.xxx.xxx.111,10.xxx.xxx.144,10.xxx.xxx.145
 
 # If using ODL outside devstack-control, replace ODL_MODE
 ODL_MODE=externalodl
@@ -77,7 +77,7 @@ minimize_polling=True
 
 [[post-config|/etc/nova/nova.conf]]
 [DEFAULT]
-novncproxy_base_url=http://10.x.x.156:8175/vnc_auto.html
+novncproxy_base_url=http://10.xxx.xxx.156:8175/vnc_auto.html
 novncproxy_port=8175
 novncproxy_host = 0.0.0.0
 use_ipv6=True
